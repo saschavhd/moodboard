@@ -1,0 +1,9 @@
+# Privé: blijft lokaal, gaat niet naar de publieke GitHub Pages-repo
+offertes/
+CONTEXT.md
+**/*.md
+!README.md
+
+# Lokaal / gegenereerd
+.claude/
+.DS_Store
